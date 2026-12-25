@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AERION: Skyward Chart — an open-world sky-isle voyage</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%; overflow: hidden;
+    background: #14213d;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  #stage {
+    position: fixed; inset: 0;
+    display: flex; align-items: center; justify-content: center;
+    background: radial-gradient(120% 120% at 50% 30%, #27406e 0%, #14213d 62%, #0d1528 100%);
+  }
+  canvas {
+    display: block;
+    width: min(100vw, calc(100vh * 16 / 9));
+    height: min(100vh, calc(100vw * 9 / 16));
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.55);
+    cursor: grab;
+  }
+  canvas:active { cursor: grabbing; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720" aria-label="AERION: Skyward Chart game canvas"></canvas>
+</div>
+<!-- Classic scripts in dependency order, one clear job per file. No ES modules,
+     so the game runs identically from file:// and any static HTTP server. -->
+<script src="./src/config.js"></script>
+<script src="./src/world.js"></script>
+<script src="./src/audio.js"></script>
+<script src="./src/input.js"></script>
+<script src="./src/player.js"></script>
+<script src="./src/quests.js"></script>
+<script src="./src/render.js"></script>
+<script src="./src/ui.js"></script>
+<script src="./src/shots.js"></script>
+<script src="./src/main.js"></script>
+</body>
+</html>
