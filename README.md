@@ -1,8 +1,8 @@
 # AERION: Skyward Chart
 
 [![make.fun bounty](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
-[![rank](https://make.fun/badge/endarfernandes/makefun-aerion-skyward-chart/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
-[![reward](https://make.fun/badge/endarfernandes/makefun-aerion-skyward-chart/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/endarfernandes/makefun-aerion-skyward-chart/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/endarfernandes/makefun-aerion-skyward-chart/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
 
 An open-world sky-isle voyage. You are the chart-keeper of Aerion, a chain of
 nine floating isles above a sea of cloud. The storm season is coming and five
